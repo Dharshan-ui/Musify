@@ -31,7 +31,7 @@ Clone the repository and install dependencies:
 
 ```bash
 git clone https://github.com/Dharshan-ui/Musify.git
-cd Musify-Project
+cd Musify
 npm install
 ```
 
