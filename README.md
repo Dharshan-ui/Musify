@@ -30,7 +30,7 @@
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/danushkumar01/Musify-Project.git
+git clone https://github.com/Dharshan-ui/Musify.git
 cd Musify-Project
 npm install
 ```
