@@ -88,7 +88,3 @@ Made with ❤️ by **Dharshan R**
 Inspired by modern music platforms and designed with performance & usability in mind.
 
 ---
-
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
